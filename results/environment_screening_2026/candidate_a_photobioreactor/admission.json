@@ -1,0 +1,47 @@
+{
+  "training_admitted": false,
+  "expert_quality": {
+    "development": {
+      "means": {
+        "constant": 0.04210387190392118,
+        "optimized_recipe": 0.056990356946071574,
+        "MFAPC": 0.057018290473259015,
+        "nominal_NMPC": 0.05863527796821085
+      },
+      "mfapc_gap": 0.027577041518051428,
+      "qualified": true
+    },
+    "validation": {
+      "means": {
+        "constant": 0.04211023191050697,
+        "optimized_recipe": 0.05752258906287175,
+        "MFAPC": 0.057546758201846016,
+        "nominal_NMPC": 0.0588236979020324
+      },
+      "mfapc_gap": 0.021707912724444115,
+      "qualified": true
+    }
+  },
+  "headroom": {
+    "development": {
+      "evaluated": true,
+      "states": 15,
+      "qualified_states": 0,
+      "qualified_scenarios": 0,
+      "qualified_fraction": 0.0,
+      "max_gain_pct": 1.565153893403201,
+      "headroom_pass": false
+    },
+    "validation": {
+      "evaluated": false,
+      "reason": "development headroom did not pass"
+    }
+  },
+  "seconds": 40.121686400001636,
+  "counts": {
+    "mfapc_horizon_solves": 19080,
+    "headroom_prefix_steps": 180,
+    "headroom_branch_steps": 18900
+  },
+  "scope": "sampled single-step/5-step local residuals; not a global impossibility result"
+}

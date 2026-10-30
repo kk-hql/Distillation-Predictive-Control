@@ -1,0 +1,5 @@
+{
+  "horizon": 4,
+  "move_weight": 0.03,
+  "ff_weight": 10.0
+}

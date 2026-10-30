@@ -1,0 +1,6 @@
+{'k': 1, 'time': 0.2, 'product': 0.001, 'volume': 57845.86121123332, 'substrate': 0.8587138023671185, 'biomass': 0.5900738008396744, 'reward': 0.05784586121123332, 'done': False}
+{'k': 2, 'time': 0.4, 'product': 0.0009990443000128526, 'volume': 57871.64601560754, 'substrate': 1.2213235761557226, 'biomass': 0.6065629319634971, 'reward': -2.9523126979097425e-05, 'done': False}
+{'k': 3, 'time': 0.6, 'product': 0.0009984197510596274, 'volume': 57877.29464562321, 'substrate': 1.3592972688546563, 'biomass': 0.6246582463507031, 'reward': -3.0503972166390225e-05, 'done': False}
+{'k': 4, 'time': 0.8, 'product': 0.0009977321319192766, 'volume': 57887.08502822433, 'substrate': 1.5190137139275564, 'biomass': 0.6432427737654532, 'reward': -3.002935628514114e-05, 'done': False}
+{'k': 5, 'time': 1.0, 'product': 0.0009969354429730983, 'volume': 57903.07559862988, 'substrate': 1.7199916075248867, 'biomass': 0.6627538624210834, 'reward': -3.0176434377804373e-05, 'done': False}
+{'completed_steps': 5, 'hours': 1.0, 'seconds': 0.05794080000487156, 'backend': 'upstream scipy odeint fast=False; import-only compatibility patch', 'native_parity_verified': False, 'full_batch_verified': False}

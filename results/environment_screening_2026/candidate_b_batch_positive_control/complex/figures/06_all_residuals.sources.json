@@ -1,0 +1,8 @@
+{
+  "sources": [
+    "results\\environment_screening_2026\\candidate_b_batch_positive_control\\complex\\residual_headroom.csv"
+  ],
+  "caption": "Every positive/negative/zero/random branch. Olive satisfies cost/safety checks; orange/brown exceeds at least one check.",
+  "ci": "none: deterministic scenarios, not independent training seeds",
+  "template": "basic.line adapted; custom scatter where stated"
+}

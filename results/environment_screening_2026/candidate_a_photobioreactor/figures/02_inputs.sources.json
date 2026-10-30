@@ -1,0 +1,11 @@
+{
+  "sources": [
+    "results\\environment_screening_2026\\candidate_a_photobioreactor\\trajectories\\development_0_MFAPC.csv",
+    "results\\environment_screening_2026\\candidate_a_photobioreactor\\trajectories\\development_0_optimized_recipe.csv",
+    "results\\environment_screening_2026\\candidate_a_photobioreactor\\trajectories\\development_0_nominal_NMPC.csv",
+    "results\\environment_screening_2026\\candidate_a_photobioreactor\\trajectories\\development_0_constant.csv"
+  ],
+  "caption": "Actual executed inputs after the common resource/actuator projection; samples are zero-order held.",
+  "ci": "none: deterministic scenarios, not independent training seeds",
+  "template": "basic.line adapted; custom scatter where stated"
+}

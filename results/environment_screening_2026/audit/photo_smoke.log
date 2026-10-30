@@ -1,0 +1,5 @@
+D:\downloadedge\anaconda\envs\pcgym\Lib\site-packages\gymnasium\spaces\box.py:231: UserWarning: WARN: Box low's precision lowered by casting to float32, current low.dtype=float64
+  gym.logger.warn(
+D:\downloadedge\anaconda\envs\pcgym\Lib\site-packages\gymnasium\spaces\box.py:297: UserWarning: WARN: Box high's precision lowered by casting to float32, current high.dtype=float64
+  gym.logger.warn(
+photo physical checks PASS

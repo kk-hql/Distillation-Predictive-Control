@@ -1,0 +1,13 @@
+﻿environment,stage,seconds,physical_smoke_steps,reproducibility_steps,native_parity_steps,optimization_objective_calls,reference_steps,identification_steps,mfapc_horizon_solves,mfapc_tuning_steps,expert_baseline_steps,nmpc_objective_calls,headroom_prefix_steps,headroom_branch_steps,original_lsoda_parity_steps,refined_lsoda_parity_steps
+photo,smoke,11.035370300000068,180,180,59,,,,,,,,,,,
+photo,experts,23.869868899986614,,,,148,60,1440,2700,2160,2160,2009,,,,
+photo,headroom,50.14033650001511,,,,,,,19080,,,,180,18900,,
+photo,train,2.904786500002956,,,,,,,,,,,,,,
+simple,smoke,0.2368068000068888,60,60,,,,,,,,,,,20,
+simple,experts,2.5977179000037722,,,,210,20,480,900,720,720,660,,,,
+simple,headroom,8.837511599995196,,,,,,,6360,,,,60,6300,,
+simple,train,3.599745299987262,,,,,,,,,,,,,,
+complex,smoke,0.23659529999713413,60,60,,,,,,,,,,,20,20
+complex,experts,2.7832246999896597,,,,71,20,480,900,720,720,393,,,,
+complex,headroom,11.345464799989713,,,,,,,6360,,,,60,6300,,
+complex,train,3.571987499977695,,,,,,,,,,,,,,

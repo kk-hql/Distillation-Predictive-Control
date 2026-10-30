@@ -1,0 +1,38 @@
+{
+  "backend": "scipy odeint fast=False; native C++ unavailable",
+  "batches": [
+    {
+      "seed": 5101,
+      "steps": 1150,
+      "nominal_hours": 230.0,
+      "reported_end_time": 229.99999999999983,
+      "ode_integrated_duration_sum": 231.90499999986264,
+      "seconds": 18.864765600010287,
+      "product": 21.541669799502447,
+      "product_times_volume": 3242577.4604120054,
+      "raw_nonpositive_intervals": 1121,
+      "raw_nonpositive_values": 1121,
+      "raw_min_first31": -0.11809038307909987,
+      "finite": true,
+      "done": true
+    },
+    {
+      "seed": 5102,
+      "steps": 1150,
+      "nominal_hours": 230.0,
+      "reported_end_time": 229.99999999999983,
+      "ode_integrated_duration_sum": 231.90499999986264,
+      "seconds": 19.583760799985612,
+      "product": 18.37689725232561,
+      "product_times_volume": 2791042.7259919834,
+      "raw_nonpositive_intervals": 1122,
+      "raw_nonpositive_values": 1122,
+      "raw_min_first31": -0.1259183856802149,
+      "finite": true,
+      "done": true
+    }
+  ],
+  "raw_clip_recorded": true,
+  "native_parity": false,
+  "expert_comparison": false
+}

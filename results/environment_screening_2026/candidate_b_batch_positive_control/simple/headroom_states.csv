@@ -1,0 +1,16 @@
+﻿split,scenario,state_step,best_valid_gain_pct,best_candidate,zero_max_error
+development,development_0,2,0.21112004352234873,"(5, 6)",0.0
+development,development_0,6,0.427175040379737,"(5, 6)",0.0
+development,development_0,10,0.03139402273238826,"(1, 6)",0.0
+development,development_0,14,0.0036264171242313533,"(5, 17)",0.0
+development,development_0,18,0.06139018975364674,"(1, 16)",0.0
+development,development_1,2,0.26822644262798856,"(5, 4)",0.0
+development,development_1,6,0.5071236822919758,"(5, 6)",0.0
+development,development_1,10,0.22477709047972608,"(5, 6)",0.0
+development,development_1,14,0.0701440327200124,"(1, 14)",0.0
+development,development_1,18,0.014045932583293326,"(1, 8)",0.0
+development,development_2,2,0.6144657075651191,"(5, 6)",0.0
+development,development_2,6,0.6282333992974444,"(5, 20)",0.0
+development,development_2,10,0.14120062106661663,"(5, 17)",0.0
+development,development_2,14,0.2058458783293947,"(5, 8)",0.0
+development,development_2,18,0.09360599423203995,"(1, 16)",0.0

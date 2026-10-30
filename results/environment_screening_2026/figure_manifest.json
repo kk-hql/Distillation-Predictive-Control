@@ -1,0 +1,30 @@
+{
+  "photo": [
+    "results\\environment_screening_2026\\candidate_a_photobioreactor\\figures\\01_states.png",
+    "results\\environment_screening_2026\\candidate_a_photobioreactor\\figures\\02_inputs.png",
+    "results\\environment_screening_2026\\candidate_a_photobioreactor\\figures\\03_validation_yield.png",
+    "results\\environment_screening_2026\\candidate_a_photobioreactor\\figures\\04_headroom.png",
+    "results\\environment_screening_2026\\candidate_a_photobioreactor\\figures\\05_tradeoff.png",
+    "results\\environment_screening_2026\\candidate_a_photobioreactor\\figures\\06_all_residuals.png"
+  ],
+  "simple": [
+    "results\\environment_screening_2026\\candidate_b_batch_positive_control\\simple\\figures\\01_states.png",
+    "results\\environment_screening_2026\\candidate_b_batch_positive_control\\simple\\figures\\02_inputs.png",
+    "results\\environment_screening_2026\\candidate_b_batch_positive_control\\simple\\figures\\03_validation_yield.png",
+    "results\\environment_screening_2026\\candidate_b_batch_positive_control\\simple\\figures\\04_headroom.png",
+    "results\\environment_screening_2026\\candidate_b_batch_positive_control\\simple\\figures\\05_tradeoff.png",
+    "results\\environment_screening_2026\\candidate_b_batch_positive_control\\simple\\figures\\06_all_residuals.png"
+  ],
+  "complex": [
+    "results\\environment_screening_2026\\candidate_b_batch_positive_control\\complex\\figures\\01_states.png",
+    "results\\environment_screening_2026\\candidate_b_batch_positive_control\\complex\\figures\\02_inputs.png",
+    "results\\environment_screening_2026\\candidate_b_batch_positive_control\\complex\\figures\\03_validation_yield.png",
+    "results\\environment_screening_2026\\candidate_b_batch_positive_control\\complex\\figures\\04_headroom.png",
+    "results\\environment_screening_2026\\candidate_b_batch_positive_control\\complex\\figures\\05_tradeoff.png",
+    "results\\environment_screening_2026\\candidate_b_batch_positive_control\\complex\\figures\\06_all_residuals.png"
+  ],
+  "pensim_audit": [
+    "results\\environment_screening_2026\\candidate_c_pensimpy\\figures\\01_recipe_states.png",
+    "results\\environment_screening_2026\\candidate_c_pensimpy\\figures\\02_raw_solver_audit.png"
+  ]
+}

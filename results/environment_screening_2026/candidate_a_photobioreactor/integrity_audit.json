@@ -1,0 +1,20 @@
+{
+  "expert_trajectories": 36,
+  "expert_failures": 0,
+  "smoke_unsafe": 0,
+  "identification_unsafe": 0,
+  "identification_replay_max_error": 0,
+  "zero_branches": 30,
+  "zero_max_error": 0.0,
+  "branch_count": 630,
+  "branch_rows": 18900,
+  "branch_physical_failures": 0,
+  "all_gain_min_pct": -10.274509107848594,
+  "all_gain_max_pct": 1.565153893403201,
+  "qualified_gain_max_pct": 1.565153893403201,
+  "qualified_candidates": 577,
+  "nmpc_nonconverged": 0,
+  "counts": {
+    "identification_audit_steps": 1440
+  }
+}

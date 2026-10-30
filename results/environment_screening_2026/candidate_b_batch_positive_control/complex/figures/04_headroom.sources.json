@@ -1,0 +1,9 @@
+{
+  "sources": [
+    "results\\environment_screening_2026\\candidate_b_batch_positive_control\\complex\\headroom_states.csv",
+    "results\\environment_screening_2026\\candidate_b_batch_positive_control\\complex\\residual_headroom.csv"
+  ],
+  "caption": "Best sampled cost-qualified complete-tail improvement, an offline optimistic diagnostic, not an online policy.",
+  "ci": "none: deterministic scenarios, not independent training seeds",
+  "template": "basic.line adapted; custom scatter where stated"
+}

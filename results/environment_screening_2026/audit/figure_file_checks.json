@@ -1,0 +1,142 @@
+[
+  {
+    "png": "results\\environment_screening_2026\\candidate_a_photobioreactor\\figures\\01_states.png",
+    "width": 2359,
+    "height": 2391,
+    "pdf_bytes": 26998,
+    "source_record": true
+  },
+  {
+    "png": "results\\environment_screening_2026\\candidate_a_photobioreactor\\figures\\02_inputs.png",
+    "width": 2359,
+    "height": 1761,
+    "pdf_bytes": 21197,
+    "source_record": true
+  },
+  {
+    "png": "results\\environment_screening_2026\\candidate_a_photobioreactor\\figures\\03_validation_yield.png",
+    "width": 2361,
+    "height": 1461,
+    "pdf_bytes": 16377,
+    "source_record": true
+  },
+  {
+    "png": "results\\environment_screening_2026\\candidate_a_photobioreactor\\figures\\04_headroom.png",
+    "width": 2360,
+    "height": 1461,
+    "pdf_bytes": 14585,
+    "source_record": true
+  },
+  {
+    "png": "results\\environment_screening_2026\\candidate_a_photobioreactor\\figures\\05_tradeoff.png",
+    "width": 2958,
+    "height": 1311,
+    "pdf_bytes": 19618,
+    "source_record": true
+  },
+  {
+    "png": "results\\environment_screening_2026\\candidate_a_photobioreactor\\figures\\06_all_residuals.png",
+    "width": 2961,
+    "height": 1311,
+    "pdf_bytes": 20603,
+    "source_record": true
+  },
+  {
+    "png": "results\\environment_screening_2026\\candidate_b_batch_positive_control\\simple\\figures\\01_states.png",
+    "width": 2361,
+    "height": 1581,
+    "pdf_bytes": 20461,
+    "source_record": true
+  },
+  {
+    "png": "results\\environment_screening_2026\\candidate_b_batch_positive_control\\simple\\figures\\02_inputs.png",
+    "width": 2361,
+    "height": 1761,
+    "pdf_bytes": 19376,
+    "source_record": true
+  },
+  {
+    "png": "results\\environment_screening_2026\\candidate_b_batch_positive_control\\simple\\figures\\03_validation_yield.png",
+    "width": 2361,
+    "height": 1461,
+    "pdf_bytes": 17083,
+    "source_record": true
+  },
+  {
+    "png": "results\\environment_screening_2026\\candidate_b_batch_positive_control\\simple\\figures\\04_headroom.png",
+    "width": 2361,
+    "height": 1461,
+    "pdf_bytes": 16253,
+    "source_record": true
+  },
+  {
+    "png": "results\\environment_screening_2026\\candidate_b_batch_positive_control\\simple\\figures\\05_tradeoff.png",
+    "width": 2961,
+    "height": 1310,
+    "pdf_bytes": 19559,
+    "source_record": true
+  },
+  {
+    "png": "results\\environment_screening_2026\\candidate_b_batch_positive_control\\simple\\figures\\06_all_residuals.png",
+    "width": 2961,
+    "height": 1311,
+    "pdf_bytes": 19442,
+    "source_record": true
+  },
+  {
+    "png": "results\\environment_screening_2026\\candidate_b_batch_positive_control\\complex\\figures\\01_states.png",
+    "width": 2361,
+    "height": 1581,
+    "pdf_bytes": 20912,
+    "source_record": true
+  },
+  {
+    "png": "results\\environment_screening_2026\\candidate_b_batch_positive_control\\complex\\figures\\02_inputs.png",
+    "width": 2361,
+    "height": 1761,
+    "pdf_bytes": 19122,
+    "source_record": true
+  },
+  {
+    "png": "results\\environment_screening_2026\\candidate_b_batch_positive_control\\complex\\figures\\03_validation_yield.png",
+    "width": 2361,
+    "height": 1461,
+    "pdf_bytes": 17349,
+    "source_record": true
+  },
+  {
+    "png": "results\\environment_screening_2026\\candidate_b_batch_positive_control\\complex\\figures\\04_headroom.png",
+    "width": 2361,
+    "height": 1461,
+    "pdf_bytes": 16240,
+    "source_record": true
+  },
+  {
+    "png": "results\\environment_screening_2026\\candidate_b_batch_positive_control\\complex\\figures\\05_tradeoff.png",
+    "width": 2961,
+    "height": 1310,
+    "pdf_bytes": 20006,
+    "source_record": true
+  },
+  {
+    "png": "results\\environment_screening_2026\\candidate_b_batch_positive_control\\complex\\figures\\06_all_residuals.png",
+    "width": 2961,
+    "height": 1311,
+    "pdf_bytes": 20105,
+    "source_record": true
+  },
+  {
+    "png": "results\\environment_screening_2026\\candidate_c_pensimpy\\figures\\01_recipe_states.png",
+    "width": 2361,
+    "height": 2391,
+    "pdf_bytes": 19978,
+    "source_record": true
+  },
+  {
+    "png": "results\\environment_screening_2026\\candidate_c_pensimpy\\figures\\02_raw_solver_audit.png",
+    "width": 2361,
+    "height": 1911,
+    "pdf_bytes": 35469,
+    "source_record": true
+  }
+]

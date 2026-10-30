@@ -1,0 +1,8 @@
+{
+  "sources": [
+    "results\\environment_screening_2026\\candidate_b_batch_positive_control\\simple\\expert_baselines.csv"
+  ],
+  "caption": "All six validation conditions per method; custom scatter, no invented fit or confidence interval.",
+  "ci": "none: deterministic scenarios, not independent training seeds",
+  "template": "basic.line adapted; custom scatter where stated"
+}

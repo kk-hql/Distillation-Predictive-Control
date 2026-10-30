@@ -1,0 +1,107 @@
+test_budget_and_telescoping_reward (test_research.ResearchTests.test_budget_and_telescoping_reward) ... ok
+test_executed_action_updates_estimator (test_research.ResearchTests.test_executed_action_updates_estimator) ... ERROR
+test_original_negative_product_is_detected (test_research.ResearchTests.test_original_negative_product_is_detected) ... ERROR
+test_snapshot_zero_full_tail_replay (test_research.ResearchTests.test_snapshot_zero_full_tail_replay) ... ERROR
+test_source_is_new_checkout (test_research.ResearchTests.test_source_is_new_checkout) ... ok
+test_true_multistep_mimo_predictor (test_research.ResearchTests.test_true_multistep_mimo_predictor) ... ERROR
+
+======================================================================
+ERROR: test_executed_action_updates_estimator (test_research.ResearchTests.test_executed_action_updates_estimator)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\TEST\control_env_screening_2026\tests\test_research.py", line 21, in test_executed_action_updates_estimator
+    p=Plant('simple');th=np.zeros((2,4));c=MFAPC(p,np.full((p.n,2),.3),np.tile(p.x0,(p.n+1,1)),th,dict(horizon=4,move_weight=.01,ff_weight=.1))
+      ^^^^^^^^^^^^^^^
+  File "D:\TEST\control_env_screening_2026\screening\core.py", line 58, in __init__
+    self.rhs=ca.Function('rhs',[x,u],[rhs(x,u)])
+                                      ^^^^^^^^
+  File "D:\TEST\control_env_screening_2026\screening\core.py", line 56, in rhs
+    def rhs(x,u): return ca.vertcat(*cls.system(0,x,[*p,*ca.vertsplit(u)]))
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\TEST\control_env_screening_2026\vendor\REINFORCE-PSE\src\models\ode.py", line 52, in system
+    y1, _ = state
+    ^^^^^
+  File "D:\downloadedge\anaconda\envs\pcgym\Lib\site-packages\casadi\casadi.py", line 17371, in __iter__
+    raise Exception("""CasADi matrices are not iterable by design.
+Exception: CasADi matrices are not iterable by design.
+                      Did you mean to iterate over m.nz, with m IM/DM/SX?
+                      Did you mean to iterate over horzsplit(m,1)/vertsplit(m,1) with m IM/DM/SX/MX?
+                      Did you expect numpy behaviour (looping over rows)? Use ca.array().
+                      
+
+======================================================================
+ERROR: test_original_negative_product_is_detected (test_research.ResearchTests.test_original_negative_product_is_detected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\TEST\control_env_screening_2026\tests\test_research.py", line 37, in test_original_negative_product_is_detected
+    p=Plant('simple');m,rows,_=episode(p,Recipe(np.tile([0,1],(p.n,1))),'test_steps')
+      ^^^^^^^^^^^^^^^
+  File "D:\TEST\control_env_screening_2026\screening\core.py", line 58, in __init__
+    self.rhs=ca.Function('rhs',[x,u],[rhs(x,u)])
+                                      ^^^^^^^^
+  File "D:\TEST\control_env_screening_2026\screening\core.py", line 56, in rhs
+    def rhs(x,u): return ca.vertcat(*cls.system(0,x,[*p,*ca.vertsplit(u)]))
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\TEST\control_env_screening_2026\vendor\REINFORCE-PSE\src\models\ode.py", line 52, in system
+    y1, _ = state
+    ^^^^^
+  File "D:\downloadedge\anaconda\envs\pcgym\Lib\site-packages\casadi\casadi.py", line 17371, in __iter__
+    raise Exception("""CasADi matrices are not iterable by design.
+Exception: CasADi matrices are not iterable by design.
+                      Did you mean to iterate over m.nz, with m IM/DM/SX?
+                      Did you mean to iterate over horzsplit(m,1)/vertsplit(m,1) with m IM/DM/SX/MX?
+                      Did you expect numpy behaviour (looping over rows)? Use ca.array().
+                      
+
+======================================================================
+ERROR: test_snapshot_zero_full_tail_replay (test_research.ResearchTests.test_snapshot_zero_full_tail_replay)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\TEST\control_env_screening_2026\tests\test_research.py", line 30, in test_snapshot_zero_full_tail_replay
+    p=Plant('simple');a=np.tile([.4,0],(p.n,1));ref,_=p.rollout(a,'test_steps');theta=np.zeros((2,4));theta[:,:2]=np.eye(2)*.6;theta[:,2:]=[[.01,-.01],[.02,-.01]]
+      ^^^^^^^^^^^^^^^
+  File "D:\TEST\control_env_screening_2026\screening\core.py", line 58, in __init__
+    self.rhs=ca.Function('rhs',[x,u],[rhs(x,u)])
+                                      ^^^^^^^^
+  File "D:\TEST\control_env_screening_2026\screening\core.py", line 56, in rhs
+    def rhs(x,u): return ca.vertcat(*cls.system(0,x,[*p,*ca.vertsplit(u)]))
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\TEST\control_env_screening_2026\vendor\REINFORCE-PSE\src\models\ode.py", line 52, in system
+    y1, _ = state
+    ^^^^^
+  File "D:\downloadedge\anaconda\envs\pcgym\Lib\site-packages\casadi\casadi.py", line 17371, in __iter__
+    raise Exception("""CasADi matrices are not iterable by design.
+Exception: CasADi matrices are not iterable by design.
+                      Did you mean to iterate over m.nz, with m IM/DM/SX?
+                      Did you mean to iterate over horzsplit(m,1)/vertsplit(m,1) with m IM/DM/SX/MX?
+                      Did you expect numpy behaviour (looping over rows)? Use ca.array().
+                      
+
+======================================================================
+ERROR: test_true_multistep_mimo_predictor (test_research.ResearchTests.test_true_multistep_mimo_predictor)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\TEST\control_env_screening_2026\tests\test_research.py", line 11, in test_true_multistep_mimo_predictor
+    p=Plant('simple');n=p.n
+      ^^^^^^^^^^^^^^^
+  File "D:\TEST\control_env_screening_2026\screening\core.py", line 58, in __init__
+    self.rhs=ca.Function('rhs',[x,u],[rhs(x,u)])
+                                      ^^^^^^^^
+  File "D:\TEST\control_env_screening_2026\screening\core.py", line 56, in rhs
+    def rhs(x,u): return ca.vertcat(*cls.system(0,x,[*p,*ca.vertsplit(u)]))
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\TEST\control_env_screening_2026\vendor\REINFORCE-PSE\src\models\ode.py", line 52, in system
+    y1, _ = state
+    ^^^^^
+  File "D:\downloadedge\anaconda\envs\pcgym\Lib\site-packages\casadi\casadi.py", line 17371, in __iter__
+    raise Exception("""CasADi matrices are not iterable by design.
+Exception: CasADi matrices are not iterable by design.
+                      Did you mean to iterate over m.nz, with m IM/DM/SX?
+                      Did you mean to iterate over horzsplit(m,1)/vertsplit(m,1) with m IM/DM/SX/MX?
+                      Did you expect numpy behaviour (looping over rows)? Use ca.array().
+                      
+
+----------------------------------------------------------------------
+Ran 6 tests in 10.179s
+
+FAILED (errors=4)

@@ -1,0 +1,1 @@
+photo ADMISSION False {'development': {'evaluated': True, 'states': 15, 'qualified_states': 0, 'qualified_scenarios': 0, 'qualified_fraction': 0.0, 'max_gain_pct': 1.565153893403201, 'headroom_pass': False}, 'validation': {'evaluated': False, 'reason': 'development headroom did not pass'}}

@@ -1,0 +1,20 @@
+# Local runtimes, temporary files and caches
+/.venvs/
+/.cache/
+/.tmp/
+/.publish/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+/.vivid/runtime.json
+
+# Local editor and credential files
+.vscode/
+.idea/
+.env
+.env.*
+*.pem
+*.key
+
+# Scientific CSV/NPZ/GZ/ZIP, figures and audit records are intentionally versioned.

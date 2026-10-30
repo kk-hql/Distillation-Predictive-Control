@@ -1,0 +1,15 @@
+[submodule "vendor/pc-gym"]
+	path = vendor/pc-gym
+	url = https://github.com/MaximilianB2/pc-gym.git
+[submodule "vendor/REINFORCE-PSE"]
+	path = vendor/REINFORCE-PSE
+	url = https://github.com/OptiMaL-PSE-Lab/REINFORCE-PSE.git
+[submodule "vendor/PenSimPy"]
+	path = vendor/PenSimPy
+	url = https://github.com/Mohan-Zhang-u/PenSimPy.git
+[submodule "vendor/smpl"]
+	path = vendor/smpl
+	url = https://github.com/Mohan-Zhang-u/smpl.git
+[submodule "vendor/fastodeint"]
+	path = vendor/fastodeint
+	url = https://github.com/Mohan-Zhang-u/fastodeint.git

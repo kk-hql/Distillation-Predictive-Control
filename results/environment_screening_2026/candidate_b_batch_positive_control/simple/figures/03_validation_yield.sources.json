@@ -1,0 +1,8 @@
+{
+  "sources": [
+    "results\\environment_screening_2026\\candidate_b_batch_positive_control\\simple\\expert_baselines.csv"
+  ],
+  "caption": "Six deterministic validation conditions. Connecting lines guide comparisons; these are not six training seeds.",
+  "ci": "none: deterministic scenarios, not independent training seeds",
+  "template": "basic.line adapted; custom scatter where stated"
+}

@@ -1,0 +1,12 @@
+{
+  "stage": "headroom",
+  "seconds": 8.837511599995196,
+  "counts": {
+    "mfapc_horizon_solves": 6360,
+    "headroom_prefix_steps": 60,
+    "headroom_branch_steps": 6300
+  },
+  "python": "3.11.16 | packaged by Anaconda, Inc. | (main, Aug 27 2026, 14:36:16) [MSC v.1942 64 bit (AMD64)]",
+  "executable": "D:\\TEST\\control_env_screening_2026\\.venvs\\reinforce\\Scripts\\python.exe",
+  "platform": "Windows-10-10.0.26200-SP0"
+}

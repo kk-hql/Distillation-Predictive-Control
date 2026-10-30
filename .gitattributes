@@ -1,0 +1,2 @@
+# Preserve the exact bytes used by scientific SHA256 manifests.
+* -text

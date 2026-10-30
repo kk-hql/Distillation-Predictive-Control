@@ -1,0 +1,29 @@
+[
+  {
+    "start": 0,
+    "success": true,
+    "message": "Optimization terminated successfully",
+    "objective": -1.1573728419104388,
+    "nfev": 24,
+    "nit": 23,
+    "min_budget_slack": 0.0
+  },
+  {
+    "start": 1,
+    "success": true,
+    "message": "Optimization terminated successfully",
+    "objective": -1.1573728418950202,
+    "nfev": 23,
+    "nit": 23,
+    "min_budget_slack": 0.0
+  },
+  {
+    "start": 2,
+    "success": true,
+    "message": "Optimization terminated successfully",
+    "objective": -1.1573728418624423,
+    "nfev": 24,
+    "nit": 24,
+    "min_budget_slack": 8.881784197001252e-16
+  }
+]
