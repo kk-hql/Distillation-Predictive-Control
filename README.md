@@ -1,6 +1,10 @@
 # MFAPC + Residual TD3 工业环境筛选
 
-本项目独立位于 `D:\TEST\control_env_screening_2026`，旧 `D:\TEST\mul-change2` 只读。真实结论见 [总决策](results/environment_screening_2026/decision.md) 和 [对比CSV](results/environment_screening_2026/comparison_summary.csv)。当前A/B三模型均未通过残差空间准入，实际TD3训练0步。PenSimPy仅安装与模型可行性审计。
+本项目独立位于 `D:\TEST\control_env_screening_2026`，旧 `D:\TEST\mul-change2` 只读。A/B三模型原始结论见 [总决策](results/environment_screening_2026/decision.md) 和 [对比CSV](results/environment_screening_2026/comparison_summary.csv)，均未通过残差空间准入，实际TD3训练0步。
+
+新增[PenSimPy模型验证报告](results/pensimpy_model_validation/report.md)：保存36条批次记录（16条完整、20条失败前缀）、6条固定操作量全批求解器重放、42项局部跨方法检查及8组新PNG/PDF。积分时钟已精确修复到230h；新种子重复记录完全相同，但原小时配方在约135h失败、黏度动力学为负、原C++方程及排液单位仍有疑点。**仅Conditional Go继续模型核验；当前No-Go正式MFAPC优化及RPL训练。** 老师原论文已读取，平台对应尚不能确认。
+
+本轮还发现旧PenSimPy审计按分钟查询小时配方，推进快60倍；旧两条轨迹和原结论全部保留，不能再称为正确小时配方复现。详见[源码审计](results/pensimpy_model_validation/source_audit.md)、[论文对应](results/pensimpy_model_validation/paper/model_correspondence.md)、[专家方案](results/pensimpy_model_validation/mfapc_feasibility.md)、[新实验复现](results/pensimpy_model_validation/reproduce.md)。
 
 ## 本轮真实结果
 
@@ -9,7 +13,7 @@
 |PC-Gym Photobioreactor|1.565154%|当前配置No-Go|
 |REINFORCE-PSE Simple|0.628233%|当前配置No-Go|
 |REINFORCE-PSE Complex|0.092592%|当前配置No-Go|
-|PenSimPy / SMPL|两条完整配方批次，尚无RPL比较|先核验裁剪和积分时钟|
+|PenSimPy / SMPL|旧两条为分钟查询诊断，尚无RPL比较|新审计见上方，原配方/物理性未过关|
 
 真实归档包含108条专家轨迹、1890条离线残差分支、90条零分支逐步重放、20组PNG/PDF与7项研究测试。前三项均未达到预注册3%门槛，未启动TD3环境训练，未打开最终测试集。局部搜索不构成全局最优证明。
 

@@ -1,0 +1,32 @@
+{
+  "frozen_files_checked": 342,
+  "frozen_files_changed": [],
+  "frozen_files_added": [],
+  "vendors": {
+    "PenSimPy": {
+      "sha": "e08fc71fef193448f3ee9a304187dc92b88f3acc",
+      "tracked_clean": true
+    },
+    "smpl": {
+      "sha": "c816917eebfde59d525e325b56d16db07e499531",
+      "tracked_clean": true
+    },
+    "fastodeint": {
+      "sha": "7d683eb7d9a13827eeddff40452710dbd9d929f0",
+      "tracked_clean": true
+    }
+  },
+  "experiment_counts": {
+    "batch_runs": 36,
+    "completed_batches": 16,
+    "failed_prefixes": 20,
+    "full_fixed_forcing_replays": 6,
+    "fixed_forcing_all_pass": true,
+    "local_solver_cases": 42,
+    "local_all_success": true,
+    "native_cpp_executed": false,
+    "expert_optimization_steps": 0,
+    "TD3_training_steps": 0
+  },
+  "checks_passed": true
+}

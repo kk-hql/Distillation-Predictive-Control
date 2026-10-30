@@ -1,0 +1,9 @@
+{
+  "paths": [
+    "results\\pensimpy_model_validation\\trajectories\\source_hours_fixed_5101\\states_controls.csv",
+    "results\\pensimpy_model_validation\\trajectories\\no_harvest_reference_5101\\states_controls.csv"
+  ],
+  "caption": "Seed5101 source-hour recipe failure near135h. Last valid states only; zoomed pH/T panels125–136h. Low volume and regulatory deterioration are associated diagnostics, not a proof of unique root cause.",
+  "template": "basic.line adapted from figures/plot_screening.py and _utils/plot_utils.py",
+  "uncertainty": "none; diagnostic seeds, not trained policies"
+}

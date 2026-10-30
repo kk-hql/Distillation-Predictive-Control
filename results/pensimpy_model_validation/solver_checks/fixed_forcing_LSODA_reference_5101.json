@@ -1,0 +1,17 @@
+{
+  "seed": 5101,
+  "label": "LSODA_reference",
+  "forcing_variant": "no_harvest_reference",
+  "steps": 1150,
+  "full_batch": true,
+  "failure": null,
+  "seconds": 23.214086499996483,
+  "rtol": 1e-10,
+  "atol": 1e-12,
+  "normalized_max_error": 0.0,
+  "terminal_product_g_L": 5.022708431345509,
+  "terminal_stock_kg": 741.1568116184854,
+  "terminal_P_relative_error": 0.0,
+  "terminal_M_relative_error": 0.0,
+  "numerical_gate": true
+}

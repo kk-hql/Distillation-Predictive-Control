@@ -1,0 +1,12 @@
+{
+  "paths": [
+    "results\\pensimpy_model_validation\\solver_checks\\fixed_forcing_LSODA_tight_5101.csv",
+    "results\\pensimpy_model_validation\\solver_checks\\fixed_forcing_BDF_tight_5101.csv",
+    "results\\pensimpy_model_validation\\solver_checks\\fixed_forcing_LSODA_tight_5102.csv",
+    "results\\pensimpy_model_validation\\solver_checks\\fixed_forcing_BDF_tight_5102.csv",
+    "results\\pensimpy_model_validation\\solver_checks\\local_all.csv"
+  ],
+  "caption": "Identical recorded forcing and pure RHS input callback, no-discharge case. Full replays compare with LSODA reference;42 local method/seed/checkpoint cases use a tighter local LSODA reference. This is not a native C++ parity test.",
+  "template": "basic.line adapted from figures/plot_screening.py and _utils/plot_utils.py",
+  "uncertainty": "none; diagnostic seeds, not trained policies"
+}

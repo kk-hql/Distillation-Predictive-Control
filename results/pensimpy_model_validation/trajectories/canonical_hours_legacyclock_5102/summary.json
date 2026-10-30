@@ -1,0 +1,38 @@
+{
+  "seed": 5102,
+  "variant": "canonical_hours_legacyclock",
+  "options": {
+    "name": "canonical_hours_legacyclock",
+    "recipe_time": "hours",
+    "clock": "legacy",
+    "clip": "legacy",
+    "solver": "odeint_lsoda",
+    "accuracy": "upstream"
+  },
+  "completed_steps": 674,
+  "attempted_intervals": 674,
+  "full_batch": false,
+  "failure": {
+    "k": 675,
+    "error": "ValueError('math domain error')",
+    "traceback": "Traceback (most recent call last):\n  File \"D:\\TEST\\control_env_screening_2026\\screening\\pensim_validation.py\", line 105, in run_batch\n    _,batch,reward,done=env.step(k,batch,*[values[key] for key in ['Fs','Foil','Fg','pressure','discharge','Fw','Fpaa']])\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"pensimpy/validation_compat.py\", line 212, in step\n  File \"D:\\TEST\\control_env_screening_2026\\screening\\pensim_validation.py\", line 71, in _validation_integrate\n    sol,info=odeint(self._rhs,x0,grid,args=(par,),tfirst=True,full_output=True,mxstep=CONF['odeint_mxstep'],**kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\downloadedge\\anaconda\\envs\\pcgym\\Lib\\site-packages\\scipy\\integrate\\_odepack_py.py\", line 252, in odeint\n    output = _odepack.odeint(func, y0, t, args, Dfun, col_deriv, ml, mu,\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\TEST\\control_env_screening_2026\\screening\\pensim_validation.py\", line 58, in _rhs\n    z=np.array(y,dtype=float,copy=True);before=z[6];result=ORIGINAL_RHS(t,z,par)\n                                                           ^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\TEST\\control_env_screening_2026\\vendor\\PenSimPy\\pensimpy\\ode\\indpensim_ode_py.py\", line 224, in indpensim_ode_py\n    pH = -math.log10(y[6])\n          ^^^^^^^^^^^^^^^^\nValueError: math domain error\n"
+  },
+  "seconds": 28.785021199990297,
+  "integrated_duration_h": 135.7549999999501,
+  "rhs_evaluations": 144312,
+  "solver_warnings": 0,
+  "rhs_input_mutation_calls_intercepted": 50568,
+  "initial_mass_kg": 0.0,
+  "negative_raw_product_intervals": 0,
+  "zero_raw_product_intervals": 1,
+  "negative_raw_viscosity_intervals": 0,
+  "min_raw_viscosity": 4.083751858909935,
+  "floor_value_count": 1,
+  "do_resets": 0,
+  "terminal_product_g_L": 5.276267773696862,
+  "terminal_stock_kg": 33.62764077614314,
+  "reward_sum_kg": 1341.399644029664,
+  "removed_product_kg": 1307.7720032535192,
+  "min_wrapped_substrate_g_L": 0.0013450768703312924,
+  "reward_accounting_error_kg": 1.5916157281026244e-12
+}

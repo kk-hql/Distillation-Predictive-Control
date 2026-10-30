@@ -1,0 +1,13 @@
+Collecting cmake
+  Downloading cmake-4.4.4-py3-none-win_amd64.whl.metadata (7.0 kB)
+Collecting ninja
+  Downloading ninja-1.13.2-py3-none-win_amd64.whl.metadata (5.4 kB)
+Collecting pybind11
+  Downloading pybind11-3.1.0-py3-none-any.whl.metadata (10 kB)
+Downloading cmake-4.4.4-py3-none-win_amd64.whl (42.3 MB)
+   ---------------------------------------- 42.3/42.3 MB 4.2 MB/s  0:00:10
+Downloading ninja-1.13.2-py3-none-win_amd64.whl (311 kB)
+Downloading pybind11-3.1.0-py3-none-any.whl (319 kB)
+Installing collected packages: pybind11, ninja, cmake
+
+Successfully installed cmake-4.4.4 ninja-1.13.2 pybind11-3.1.0

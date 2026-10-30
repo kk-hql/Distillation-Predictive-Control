@@ -1,0 +1,17 @@
+{
+  "seed": 5102,
+  "label": "BDF_tight",
+  "forcing_variant": "no_harvest_reference",
+  "steps": 1150,
+  "full_batch": true,
+  "failure": null,
+  "seconds": 31.856395500013605,
+  "rtol": 1e-08,
+  "atol": 1e-10,
+  "normalized_max_error": 4.226532922085147e-07,
+  "terminal_product_g_L": 4.686064313924272,
+  "terminal_stock_kg": 703.4933980554738,
+  "terminal_P_relative_error": 5.10821147252185e-09,
+  "terminal_M_relative_error": 5.191834074995689e-09,
+  "numerical_gate": true
+}

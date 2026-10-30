@@ -1,0 +1,218 @@
+{
+  "version": "pensim-validation-v1-2026-10-30",
+  "purpose": "model and numerical validation only; no expert optimization or TD3 training",
+  "seeds": [
+    5101,
+    5102
+  ],
+  "fresh_audit_seed": 5103,
+  "duration_hours": 230.0,
+  "control_interval_hours": 0.2,
+  "controls_per_batch": 1150,
+  "rhs_step1_hours": 0.005,
+  "primary_solver": "odeint_lsoda",
+  "rtol": 1e-08,
+  "atol": 1e-10,
+  "reference_rtol": 1e-10,
+  "reference_atol": 1e-12,
+  "odeint_mxstep": 10000,
+  "numerical_acceptance": {
+    "terminal_product_relative": 0.001,
+    "terminal_mass_relative": 0.001,
+    "normalized_state_endpoint_max": 0.005
+  },
+  "state_scales": [
+    10,
+    20,
+    1,
+    30,
+    200000,
+    250000,
+    1e-06,
+    300,
+    1000000,
+    10,
+    5000,
+    30,
+    30,
+    30,
+    30,
+    1000000000000,
+    1000000000000,
+    1000000000000,
+    1000000000000,
+    1000000000000,
+    1000000000000,
+    1000000000000,
+    1000000000000,
+    1000000000000,
+    1000000000000,
+    1000000000000,
+    1,
+    1,
+    10000,
+    2000,
+    2000,
+    1,
+    1
+  ],
+  "full_runs": [
+    {
+      "name": "legacy_replay",
+      "recipe_time": "minutes",
+      "clock": "legacy",
+      "clip": "legacy",
+      "solver": "odeint_lsoda",
+      "accuracy": "upstream"
+    },
+    {
+      "name": "clock_only_fixed",
+      "recipe_time": "minutes",
+      "clock": "exact",
+      "clip": "legacy",
+      "solver": "odeint_lsoda",
+      "accuracy": "upstream"
+    },
+    {
+      "name": "canonical_hours_legacyclock",
+      "recipe_time": "hours",
+      "clock": "legacy",
+      "clip": "legacy",
+      "solver": "odeint_lsoda",
+      "accuracy": "upstream"
+    },
+    {
+      "name": "clock_fixed_default",
+      "recipe_time": "hours",
+      "clock": "exact",
+      "clip": "legacy",
+      "solver": "odeint_lsoda",
+      "accuracy": "upstream"
+    },
+    {
+      "name": "clock_fixed_tight",
+      "recipe_time": "hours",
+      "clock": "exact",
+      "clip": "legacy",
+      "solver": "odeint_lsoda",
+      "accuracy": "tight"
+    },
+    {
+      "name": "clock_fixed_reference",
+      "recipe_time": "hours",
+      "clock": "exact",
+      "clip": "legacy",
+      "solver": "odeint_lsoda",
+      "accuracy": "reference"
+    },
+    {
+      "name": "no_product_floor",
+      "recipe_time": "hours",
+      "clock": "exact",
+      "clip": "without_product",
+      "solver": "odeint_lsoda",
+      "accuracy": "tight"
+    },
+    {
+      "name": "no_viscosity_floor",
+      "recipe_time": "hours",
+      "clock": "exact",
+      "clip": "without_viscosity",
+      "solver": "odeint_lsoda",
+      "accuracy": "tight"
+    },
+    {
+      "name": "no_product_viscosity_floor",
+      "recipe_time": "hours",
+      "clock": "exact",
+      "clip": "without_product_viscosity",
+      "solver": "odeint_lsoda",
+      "accuracy": "tight"
+    },
+    {
+      "name": "no_endpoint_floors",
+      "recipe_time": "hours",
+      "clock": "exact",
+      "clip": "none",
+      "solver": "odeint_lsoda",
+      "accuracy": "tight"
+    },
+    {
+      "name": "source_hours_legacyclock",
+      "recipe_time": "hours",
+      "clock": "legacy",
+      "clip": "legacy",
+      "solver": "odeint_lsoda",
+      "accuracy": "upstream",
+      "protect_rhs": false
+    },
+    {
+      "name": "source_hours_fixed",
+      "recipe_time": "hours",
+      "clock": "exact",
+      "clip": "legacy",
+      "solver": "odeint_lsoda",
+      "accuracy": "upstream",
+      "protect_rhs": false
+    },
+    {
+      "name": "no_harvest_tight",
+      "recipe_time": "hours",
+      "clock": "exact",
+      "clip": "legacy",
+      "solver": "odeint_lsoda",
+      "accuracy": "tight",
+      "protect_rhs": true,
+      "discharge_zero": true
+    },
+    {
+      "name": "no_harvest_reference",
+      "recipe_time": "hours",
+      "clock": "exact",
+      "clip": "legacy",
+      "solver": "odeint_lsoda",
+      "accuracy": "reference",
+      "protect_rhs": true,
+      "discharge_zero": true
+    },
+    {
+      "name": "no_harvest_without_product_viscosity",
+      "recipe_time": "hours",
+      "clock": "exact",
+      "clip": "without_product_viscosity",
+      "solver": "odeint_lsoda",
+      "accuracy": "tight",
+      "protect_rhs": true,
+      "discharge_zero": true
+    }
+  ],
+  "independent_solver": {
+    "full_batch_method": "BDF",
+    "rtol": 1e-08,
+    "atol": 1e-10,
+    "fixed_executed_controls": true,
+    "checkpoints": [
+      1,
+      125,
+      250,
+      500,
+      750,
+      1000,
+      1149
+    ],
+    "local_hours": 0.2,
+    "methods": [
+      "LSODA",
+      "BDF",
+      "Radau"
+    ]
+  },
+  "invariants": {
+    "allow_nan_mask": false,
+    "clip_is_not_physical_safety_proof": true,
+    "preserve_upstream_rhs": true,
+    "record_all_raw_states": true,
+    "record_executed_inputs": true
+  },
+  "operational_cap_seconds_per_interval": 5
+}
