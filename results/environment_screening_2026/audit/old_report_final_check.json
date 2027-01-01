@@ -1,5 +1,0 @@
-{
-  "selected_report_hashes_unchanged": true,
-  "scope": "compared late-stage read-only snapshot to final snapshot; old workspace received no write commands",
-  "reports": 7
-}

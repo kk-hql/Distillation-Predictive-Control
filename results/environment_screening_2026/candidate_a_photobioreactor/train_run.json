@@ -1,8 +1,0 @@
-{
-  "stage": "train",
-  "seconds": 2.904786500002956,
-  "counts": {},
-  "python": "3.11.16 | packaged by Anaconda, Inc. | (main, Aug 27 2026, 14:36:16) [MSC v.1942 64 bit (AMD64)]",
-  "executable": "D:\\TEST\\control_env_screening_2026\\.venvs\\pcgym\\Scripts\\python.exe",
-  "platform": "Windows-10-10.0.26200-SP0"
-}

@@ -1,0 +1,147 @@
+{
+  "date": "2026-10-17",
+  "horizon": 300,
+  "dt": 1.0,
+  "time_unit": "source-model time unit; no SI-time conversion claim",
+  "reference": [
+    0.91,
+    0.935,
+    0.89,
+    0.925
+  ],
+  "segment_steps": 75,
+  "reference_preview": false,
+  "normalization": {
+    "y_offset": 0.9,
+    "y_scale": 0.05,
+    "R_offset": 3.0,
+    "R_scale": 3.0
+  },
+  "actuator": {
+    "Rmin": 1.0,
+    "Rmax": 10.0,
+    "max_step": 0.1
+  },
+  "development": [
+    {
+      "name": "dev_nominal",
+      "alpha": 1.6,
+      "seed": 410
+    },
+    {
+      "name": "dev_low",
+      "alpha": 1.46,
+      "seed": 411
+    },
+    {
+      "name": "dev_high",
+      "alpha": 1.74,
+      "seed": 412
+    },
+    {
+      "name": "dev_drift",
+      "alpha": 1.68,
+      "alpha_after": 1.52,
+      "switch": 140,
+      "seed": 413
+    },
+    {
+      "name": "dev_noise",
+      "alpha": 1.6,
+      "noise": 0.0004,
+      "seed": 414
+    }
+  ],
+  "phase": "Add model NMPC as a reference; PID is supplementary, never the sole progress gate.",
+  "seed": 20261020,
+  "nominal_alpha": 1.6,
+  "bias_gain": 1.0,
+  "MPC_tuning": {
+    "global_candidates": 9,
+    "horizons": [
+      10,
+      20,
+      30
+    ],
+    "lambda": [
+      0.1,
+      10.0,
+      1000.0
+    ],
+    "local_candidates": 3,
+    "local_lambda_multipliers": [
+      0.1,
+      0.316227766,
+      3.16227766
+    ],
+    "workers": 3,
+    "status": "Planned budget. Three local candidates stopped before completion."
+  },
+  "selection": "Before testing, select shortest horizon within 1% of lowest development score, then lowest score. 9 global candidates completed. See runtime_budget_amendment.json.",
+  "score": "IAE/(300*0.05)+0.02*mean((delta_R/0.1)^2); failure/incomplete adds1000",
+  "information": {
+    "NMPC_nominal_output": "measured top composition, actual reflux endpoint, common known initial condition, nominal alpha1.6, nonlinear shadow model and output bias correction; no true internal state or true alpha",
+    "NMPC_matched_state_reference": "all true current tray states and true current alpha; constant current alpha and current reference over forecast; information-rich diagnostic reference, not a guaranteed optimum",
+    "FFDL_and_PID": "measured top composition and executed endpoint I/O histories; common known initialization"
+  },
+  "main_comparison": "FFDL+TD3 vs identical FFDL without learning remains the improvement test. This round adds NMPC/PID baseline context only, no TD3 training.",
+  "benchmark_success": "No mandatory outperform-PID gate. Report IAE, executed TV, fixed score, constraint violations, and MPC nominal versus matched-information difference.",
+  "representative": "test_nominal_1635",
+  "test": [
+    {
+      "name": "test_low_1485",
+      "alpha": 1.485,
+      "seed": 1100
+    },
+    {
+      "name": "test_nominal_1565",
+      "alpha": 1.565,
+      "seed": 1101
+    },
+    {
+      "name": "test_nominal_1635",
+      "alpha": 1.635,
+      "seed": 1102
+    },
+    {
+      "name": "test_high_1715",
+      "alpha": 1.715,
+      "seed": 1103
+    },
+    {
+      "name": "test_drift_up",
+      "alpha": 1.535,
+      "alpha_after": 1.665,
+      "switch": 143,
+      "seed": 1104
+    },
+    {
+      "name": "test_drift_down",
+      "alpha": 1.665,
+      "alpha_after": 1.535,
+      "switch": 153,
+      "seed": 1105
+    },
+    {
+      "name": "test_noise_1585",
+      "alpha": 1.585,
+      "noise": 0.0004,
+      "seed": 1106
+    },
+    {
+      "name": "test_noise_stress_1655",
+      "alpha": 1.655,
+      "noise": 0.0008,
+      "seed": 1107
+    }
+  ],
+  "limits": [
+    "MPC is a new implementation based on public do-mpc/pc-gym architecture, not a reproduction of an unverified epelRL paper MPC.",
+    "Same reused epelRL RHS but custom benchmark wrapper, references and noise protocol; not original repository evaluation results.",
+    "Inherited FFDL/PID have accumulated previous tuning. MPC planned 12 candidates; 9 completed and 3 stopped (see runtime_budget_amendment.json); budgets are unequal.",
+    "Matched-state reference receives additional true information; not a same-information comparison or proven global upper bound.",
+    "Bias correction is an engineering observer design; no general offset-free/stability theorem claimed.",
+    "Common reference task remains known, no unseen-reference generalization claim."
+  ],
+  "selection_planned": "Minimum development mean normalized IAE plus fixed 0.02 normalized squared executed-move cost; failed episodes add 1000. No retuning inherited PID/FFDL."
+}

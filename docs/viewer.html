@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>精馏塔控制实验室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#122f45;background:#f1f5f7;font:15px/1.6 system-ui,'Microsoft YaHei',sans-serif}main{max-width:1080px;margin:auto;padding:28px 4%}small{letter-spacing:2px;color:#007669;font-weight:700}h1{font-size:clamp(24px,4vw,37px);margin:7px 0}p{color:#475e70}section{background:white;padding:18px 24px;margin:14px 0;border:1px solid #dce5ec;border-radius:12px}header{display:flex;flex-wrap:wrap;gap:10px}select{width:100%;background:white;padding:8px;border:1px solid #adc2d1;border-radius:6px;font:inherit;color:inherit}label{flex:1;min-width:180px;font-weight:bold}table{width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}th,td{padding:7px;border-bottom:1px solid #e4eaee}th:first-child,td:first-child{text-align:left}svg{width:100%;display:block}input{width:100%;accent-color:#007669}article{overflow:auto}button{padding:6px 10px;border:1px solid #adc2d1;color:#16435b;background:white;border-radius:5px;cursor:pointer}button:hover{background:#e0f7f0}#info{font-variant-numeric:tabular-nums}h3{margin:0}</style>
+<main><small>PROCESS CONTROL　 /　 90 RUNS　 /　 27,000 STEPS</small>
+<h1>精馏塔闭环轨迹对照</h1><p>从同一工况选择两种控制器。拖动时间轴读取每步真实组分，虚线表示跟踪目标。所有数据来自存档仿真。</p>
+<button onclick="pick(0)">输出历史消融</button> <button onclick="pick(1)">强噪声</button> <button onclick="pick(2)">参数下漂</button>
+<section><header><label>实验<select id="suite"></select></label><label>测试工况<select id="scenario"></select></label><label style="color:#195bb0">控制器 A<select id="a"></select></label><label style="color:#bd491d">控制器 B<select id="b"></select></label></header>
+<article><table><thead><tr><th>全程统计</th><th>IAE ↓</th><th>TV ↓</th><th>RMSE ↓</th></tr></thead><tbody id="stats"></tbody></table></article><p id="note"></p></section>
+<section><div id="info"></div><input id="time" type="range" min="1" max="300" value="170" aria-label="模型步"><div id="graphs"></div></section>
+<p>IAE为绝对误差积分，TV为回流比总变差。单个工况不能代表整套实验，模型步不对应实际秒数。</p></main>
+<script>
+const data=/*DATA*/null, el=id=>document.getElementById(id),v=id=>el(id).value,colors=['#195bb0','#bd491d'];
+function options(id,keys,val){el(id).replaceChildren(...keys.map(k=>new Option(k,k)));if(keys.includes(val))el(id).value=val}
+function change(c){options('scenario',Object.keys(data[v('suite')]),c);const keys=Object.keys(data[v('suite')][v('scenario')]),q=v('suite')==='qp';options('a',keys,q?'FFDL_QP':'NMPC_nominal_output');options('b',keys,q?'FFDL_no_history':'PID_tracking');draw()}
+function pick(i){el('suite').value=i?'nmpc':'qp';change(['test_drift_up','test_noise_stress_1655','test_drift_down'][i])}
+function draw(){
+const d=data[v('suite')][v('scenario')],names=[v('a'),v('b')],r=names.map(k=>d[k]),j=Number(v('time'))-1;
+el('stats').innerHTML=r.map((t,i)=>'<tr style="color:'+colors[i]+'"><td>'+names[i]+'</td>'+t.metrics.map(x=>'<td>'+x.toFixed(5)+'</td>').join('')+'</tr>').join('');
+el('note').textContent=names.some(k=>k.includes('matched'))?'注意：匹配状态参考组额外读取真实状态和参数。':names[0]===names[1]?'当前为同一方法。':'';
+el('info').textContent='第 '+(j+1)+' 步　目标 '+r[0].reference[j].toFixed(3)+'　A '+r[0].true_y[j].toFixed(5)+'　B '+r[1].true_y[j].toFixed(5);
+el('graphs').innerHTML=['true_y','R','delta_R'].map((k,index)=>{
+const arrays=r.map(t=>t[k]);if(!index)arrays.push(r[0].reference);
+const lo=Math.min(...arrays.flat()),hi=Math.max(...arrays.flat()),x=i=>72+820*i/299,y=z=>154-130*(z-lo)/(hi-lo||1);
+let s='<h3>'+['塔顶组分','回流比 R','每步变化量 ΔR'][index]+'</h3><svg viewBox="0 0 915 184" role="img">';
+for(let i=0;i<=4;i++){let z=lo+(hi-lo)*i/4;s+='<path stroke="#dce5ec" d="M72 '+y(z)+'h820"/><text x="2" y="'+(y(z)+5)+'">'+z.toFixed(3)+'</text>'}
+for(let t of [1,75,150,225,300])s+='<text text-anchor="middle" x="'+x(t-1)+'" y="178">'+t+'</text>';
+arrays.forEach((a,i)=>{s+='<polyline fill="none" stroke="'+(colors[i]||'#344454')+'" stroke-width="2" stroke-dasharray="'+(i==2?'6 4':'none')+'" points="'+a.map((z,h)=>x(h)+','+y(z)).join(' ')+'"/>'});
+return s+'<path d="M'+x(j)+' 14v143" stroke="#008575"/></svg>'}).join('')}
+options('suite',['qp','nmpc']);el('suite').onchange=()=>change();for(let id of ['a','b','scenario','time'])el(id).oninput=draw;pick(0)
+</script></html>

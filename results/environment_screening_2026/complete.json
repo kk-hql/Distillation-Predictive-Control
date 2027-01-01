@@ -1,9 +1,0 @@
-{
-  "status": "completed_screening_and_C_audit; conditional_training_correctly_not_run",
-  "date_user_timezone": "2026-10-30 Asia/Shanghai",
-  "artifacts": 340,
-  "artifact_bytes": 16915604,
-  "trained_models": 0,
-  "test_opened": false,
-  "source_archive": "audit/custom_sources.zip"
-}

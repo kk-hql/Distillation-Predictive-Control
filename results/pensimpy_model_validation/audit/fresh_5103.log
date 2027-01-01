@@ -1,5 +1,0 @@
-no_harvest_reference 5103 250 P 2.663609041977709
-no_harvest_reference 5103 500 P 10.572858929870565
-no_harvest_reference 5103 750 P 6.944757082633958
-no_harvest_reference 5103 1000 P 5.304665520785104
-{"seed": 5103, "variant": "no_harvest_reference", "options": {"name": "no_harvest_reference", "recipe_time": "hours", "clock": "exact", "clip": "legacy", "solver": "odeint_lsoda", "accuracy": "reference", "protect_rhs": true, "discharge_zero": true}, "completed_steps": 1150, "attempted_intervals": 1150, "full_batch": true, "failure": null, "seconds": 28.02706780002336, "integrated_duration_h": 230.0, "rhs_evaluations": 216233, "solver_warnings": 0, "rhs_input_mutation_calls_intercepted": 0, "initial_mass_kg": 0.0, "negative_raw_product_intervals": 0, "zero_raw_product_intervals": 1, "negative_raw_viscosity_intervals": 58, "min_raw_viscosity": -0.2683977310160027, "floor_value_count": 60, "do_resets": 0, "terminal_product_g_L": 4.5278740133005, "terminal_stock_kg": 668.3160664539661, "reward_sum_kg": 668.3160664539661, "removed_product_kg": -0.0, "min_wrapped_substrate_g_L": 0.001780309043460523, "reward_accounting_error_kg": 0.0}

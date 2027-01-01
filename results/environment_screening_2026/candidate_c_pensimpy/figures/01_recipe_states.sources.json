@@ -1,9 +1,0 @@
-{
-  "sources": [
-    "results\\environment_screening_2026\\candidate_c_pensimpy\\recipe_5101.csv",
-    "results\\environment_screening_2026\\candidate_c_pensimpy\\recipe_5102.csv"
-  ],
-  "caption": "Two actual original-recipe SciPy audit batches. These are seeds, not competing algorithms; native clipping is retained and audited separately.",
-  "ci": "none: deterministic scenarios, not independent training seeds",
-  "template": "basic.line adapted; custom scatter where stated"
-}

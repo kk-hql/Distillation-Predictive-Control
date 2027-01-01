@@ -1,3 +1,0 @@
-photo {'episodes': 38, 'maximum_normalized_error': 5.380398585864976e-08, 'minimum_substep_state': 0.009761421747505649, 'rhs_calls': 107871}
-simple {'episodes': 38, 'maximum_normalized_error': 1.9003666691108645e-06, 'minimum_substep_state': 0.0, 'rhs_calls': 27154}
-complex {'episodes': 38, 'maximum_normalized_error': 1.1489943307907424e-07, 'minimum_substep_state': 0.0, 'rhs_calls': 24348}

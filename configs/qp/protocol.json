@@ -1,0 +1,42 @@
+{
+  "date":"2026-10-17",
+  "phase":"FFDL history and explicit future-input constraints; no RL",
+  "seed":20261018,
+  "horizon":300,
+  "dt":1.0,
+  "time_unit":"source-model time unit; no SI-time conversion claim",
+  "reference":[0.91,0.935,0.89,0.925],
+  "segment_steps":75,
+  "reference_preview":false,
+  "initial_state":"same source nominal initial state at R=3",
+  "normalization":{"y_offset":0.9,"y_scale":0.05,"R_offset":3.0,"R_scale":3.0},
+  "actuator":{"Rmin":1.0,"Rmax":10.0,"max_step":0.1},
+  "score":"mean(abs(true_y_next-reference)/0.05)+0.02*mean((delta_R/0.1)^2); incomplete/failed controller or plant adds 1000",
+  "selection":"development only; validation report-only; freeze before test; previously opened test results are background only",
+  "budget":{"PID":88,"CFDL_QP":88,"FFDL_QP":88,"workers":3},
+  "candidate_scope":{"FFDL_Ly":[1,2,3],"FFDL_Lu":[1,2],"Np":[10,20,30],"Nu":[3,5],"lambda_range":[0.0001,1000.0],"mu_range":[0.00001,0.1],"eta_range":[0.1,1.0],"initial_pole_range":[0.55,0.97],"b0_range":[0.02,0.6],"forecast":["hold","hierarchical"],"rho":1.0},
+  "ablation":"same selected FFDL parameters: remove future constraints; remove output-history contribution in prediction only; switch forecast mode. Estimator remains the same in each conditional ablation. No separate retuning.",
+  "representative":"test_nominal_159",
+  "success":{"mean_test_IAE_vs_PID_reduction_percent":10.0,"max_TV_vs_PID_ratio":1.1,"zero_failures_and_violations":true},
+  "development":[
+    {"name":"dev_nominal","alpha":1.60,"seed":410},
+    {"name":"dev_low","alpha":1.46,"seed":411},
+    {"name":"dev_high","alpha":1.74,"seed":412},
+    {"name":"dev_drift","alpha":1.68,"alpha_after":1.52,"switch":140,"seed":413},
+    {"name":"dev_noise","alpha":1.60,"noise":0.0004,"seed":414}
+  ],
+  "validation":[
+    {"name":"val_low","alpha":1.51,"seed":510},
+    {"name":"val_high","alpha":1.69,"seed":511},
+    {"name":"val_drift","alpha":1.52,"alpha_after":1.68,"switch":140,"seed":512},
+    {"name":"val_noise","alpha":1.62,"noise":0.0004,"seed":513}
+  ],
+  "test":[
+    {"name":"test_low_147","alpha":1.47,"seed":610},
+    {"name":"test_nominal_159","alpha":1.59,"seed":611},
+    {"name":"test_high_173","alpha":1.73,"seed":612},
+    {"name":"test_drift_up","alpha":1.50,"alpha_after":1.69,"switch":125,"seed":613},
+    {"name":"test_drift_down","alpha":1.70,"alpha_after":1.51,"switch":160,"seed":614},
+    {"name":"test_noise","alpha":1.57,"noise":0.0004,"seed":615}
+  ]
+}

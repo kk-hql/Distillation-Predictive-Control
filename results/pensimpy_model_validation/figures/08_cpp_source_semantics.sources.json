@@ -1,8 +1,0 @@
-{
-  "paths": [
-    "results\\pensimpy_model_validation\\solver_checks\\cpp_semantics_all.csv"
-  ],
-  "caption": "Static expression evaluation on captured states only; C++ was not compiled or run. Integer1/3 evaluates to0 in C++, proving a source equation discrepancy independently of integrator choice.",
-  "template": "basic.line adapted from figures/plot_screening.py and _utils/plot_utils.py",
-  "uncertainty": "none; diagnostic seeds, not trained policies"
-}

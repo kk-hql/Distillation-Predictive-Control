@@ -1,8 +1,0 @@
-{
-  "sources": [
-    "results\\environment_screening_2026\\candidate_c_pensimpy\\raw_ode_states.csv"
-  ],
-  "caption": "Raw state index9 is viscosity. Plot zoom is explicitly restricted to after20h. Cumulative solver-duration excess does not mean the reported wallclock batch time changed.",
-  "ci": "none: deterministic scenarios, not independent training seeds",
-  "template": "basic.line adapted; custom scatter where stated"
-}

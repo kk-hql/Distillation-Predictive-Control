@@ -1,0 +1,25 @@
+{
+  "time": "2026-10-17T19:14:13.676627+08:00",
+  "original_plan": "9 global +3 local, choose minimum development score",
+  "reason": "Long-horizon solver time substantially exceeded pilot estimate; complete a bounded MVP comparison.",
+  "stop_race": "At the last progress check6 global candidates were visible. By actual process stop all9 global candidates had completed; all9 are retained. The three in-flight local tasks were terminated.",
+  "new_rule": "Among completed configurations with score<=1.01*best development score, choose shortest horizon then lowest score. Applied before test.",
+  "completed_candidates": 9,
+  "aborted_local_candidates": 3,
+  "completed_recorded_steps": 13500,
+  "aborted_partial_steps": "Not persisted; not counted as zero or included in completed recorded steps.",
+  "worker_start_to_stop_seconds": 1385.203774,
+  "declared_before_test": true,
+  "global_best": {
+    "horizon": 30,
+    "lam": 10.0,
+    "bias_gain": 1.0
+  },
+  "selected": {
+    "horizon": 20,
+    "lam": 10.0,
+    "bias_gain": 1.0
+  },
+  "selected_score_penalty_vs_development_best_percent": 0.1368323204733013,
+  "sensitivity": "Evaluate global-best parameters on predeclared representative case for both MPC information modes; report separately, do not use to select."
+}

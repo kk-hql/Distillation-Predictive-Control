@@ -1,8 +1,0 @@
-Traceback (most recent call last):
-  File "<frozen runpy>", line 198, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "D:\TEST\control_env_screening_2026\figures\plot_screening.py", line 14, in <module>
-    from screening.core import ROOT,OUT,CONFIG,folder,dump,csvwrite
-  File "D:\TEST\control_env_screening_2026\screening\core.py", line 13, in <module>
-    import casadi as ca
-ModuleNotFoundError: No module named 'casadi'

@@ -1,8 +1,0 @@
-{
-  "completed_steps": 5,
-  "hours": 1.0,
-  "seconds": 0.057982099999208,
-  "backend": "upstream scipy odeint fast=False; import-only compatibility patch",
-  "native_parity_verified": false,
-  "full_batch_verified": false
-}

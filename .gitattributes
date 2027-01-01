@@ -1,2 +1,5 @@
-# Preserve the exact bytes used by scientific SHA256 manifests.
-* -text
+* text=auto
+*.csv text eol=lf
+*.json text eol=lf
+*.png binary
+*.gif binary
