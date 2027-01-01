@@ -2,7 +2,7 @@
 
 [English](README_EN.md) · [数学模型与实现](docs/method.md) · [实验结果](docs/results.md) · [复现指南](docs/reproduce.md) · [来源与许可](docs/sources.md)
 
-**黄启良**　Python · CasADi · QRQP · do-mpc · IPOPT
+Python · CasADi · QRQP · do-mpc · IPOPT
 
 塔顶组分需要跟踪四段目标值，回流比每步最多变化0.1。为研究有限动作幅度下的跟踪表现，我在epelRL精馏塔模型上实现了约束预测控制和输出反馈NMPC，设计了两组独立的闭环对照实验。
 
