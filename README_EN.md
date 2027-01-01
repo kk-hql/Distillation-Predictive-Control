@@ -2,7 +2,7 @@
 
 [中文](README.md) · [Reproduction](docs/reproduce.md) · [Attribution](docs/sources.md)
 
-**Qiliang Huang** · Python · CasADi · QRQP · do-mpc · IPOPT
+Python · CasADi · QRQP · do-mpc · IPOPT
 
 How much does output history matter when the reflux ratio can change by at most 0.1 per step? Does nonlinear MPC reduce actuator movement under model mismatch? I implemented two closed-loop benchmarks around the epelRL distillation model to investigate these questions.
 
