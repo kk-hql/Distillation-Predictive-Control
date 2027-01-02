@@ -12,7 +12,7 @@ How much does output history matter when the reflux ratio can change by at most 
 
 The full-form dynamic linearization predictor estimates incremental sensitivities online. It predicts ten samples ahead and optimizes five input moves. The QP imposes cumulative reflux bounds and individual move limits. When QRQP reports failure, SLSQP solves the same constrained objective.
 
-Across six scenarios, removing output-history terms from the predictor increased both integrated absolute error (IAE) and total variation of reflux (TV) in every case. Mean IAE rose from 1.669 to 4.437. Solving without constraints and clipping at execution yielded 1.695. The constrained controller missed its joint improvement target against PID, with approximately 1.1% lower IAE and 44% higher TV.
+With controller settings fixed, removing output history increased mean IAE from 1.669 to 4.437 across six scenarios. Compared with PID, constrained FFDL-QP slightly reduced mean IAE (1.688 to 1.669) but increased mean reflux TV (7.431 to 10.695). These weights missed the joint target of a 10% reduction in IAE and TV at or below 1.1 times the PID value. A next experiment would increase the penalty on input increments and measure the resulting trade-off.
 
 ## Output-feedback NMPC
 
